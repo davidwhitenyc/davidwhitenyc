@@ -1,0 +1,49 @@
+# This repo exists only to serve README.md on the GitHub profile page.
+# Anything else that lands here (OS cruft, editor settings, AI tooling) stays local.
+
+# --- Claude / AI assistant files ---
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+.claudeignore
+.junie/
+
+# Gemini CLI / Gemini Code Assist
+# .gemini/ holds project settings.json (and Antigravity's config.json);
+# GEMINI.md is the context file; .geminiignore and .aiexclude are exclusion lists.
+.gemini/
+GEMINI.md
+.geminiignore
+.aiexclude
+
+# Google Antigravity
+# .agents/ is the current rules dir (incl. rules.json); .agent/ is the legacy path.
+.agents/
+.agent/
+
+# Cross-tool agent instructions (read by Antigravity, Codex, Cursor, others)
+AGENTS.md
+
+# --- macOS ---
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# --- Google Drive sync artifacts ---
+# This folder lives in Google Drive; these appear during sync conflicts.
+.~*
+*.gdoc
+*.gsheet
+Icon?
+
+# --- Editors / IDEs (WebStorm, PyCharm, VS Code) ---
+.idea/
+.vscode/
+*.swp
+*~
+
+# --- Secrets (should never exist here, but just in case) ---
+.env
+.env.*
