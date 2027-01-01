@@ -1,1 +1,1 @@
-Data Leader & Educator | I’m devoted to using data to solve real-world problems and teaching others to do the same. | Tools: SQL, Python, VAN, Illustrator
+Data Strategist & Educator | Building data pipelines and visualizations for organizers, advocates, and campaigns | Python, BigQuery, marimo, Parsons, VAN, Civis
